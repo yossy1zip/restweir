@@ -1,0 +1,102 @@
+{
+  "aliases": {
+    "eth": "ethereum",
+    "arb": "arbitrum",
+    "op": "optimism",
+    "matic": "polygon",
+    "bnb": "bsc",
+    "avax": "avalanche"
+  },
+  "chains": {
+    "ethereum": {
+      "chainId": 1,
+      "drpc": "ethereum",
+      "rpc": [
+        "https://ethereum-rpc.publicnode.com",
+        "https://1rpc.io/eth",
+        "https://eth.llamarpc.com"
+      ]
+    },
+    "arbitrum": {
+      "chainId": 42161,
+      "drpc": "arbitrum",
+      "rpc": [
+        "https://arbitrum-one-rpc.publicnode.com",
+        "https://1rpc.io/arb",
+        "https://arb1.arbitrum.io/rpc"
+      ]
+    },
+    "optimism": {
+      "chainId": 10,
+      "drpc": "optimism",
+      "rpc": [
+        "https://optimism-rpc.publicnode.com",
+        "https://1rpc.io/op",
+        "https://mainnet.optimism.io"
+      ]
+    },
+    "base": {
+      "chainId": 8453,
+      "drpc": "base",
+      "rpc": [
+        "https://base-rpc.publicnode.com",
+        "https://1rpc.io/base",
+        "https://mainnet.base.org"
+      ]
+    },
+    "polygon": {
+      "chainId": 137,
+      "drpc": "polygon",
+      "rpc": [
+        "https://polygon-bor-rpc.publicnode.com",
+        "https://1rpc.io/matic",
+        "https://polygon-rpc.com"
+      ]
+    },
+    "bsc": {
+      "chainId": 56,
+      "drpc": "bsc",
+      "rpc": [
+        "https://bsc-rpc.publicnode.com",
+        "https://1rpc.io/bnb",
+        "https://bsc-dataseed.binance.org"
+      ]
+    },
+    "avalanche": {
+      "chainId": 43114,
+      "drpc": "avalanche",
+      "rpc": [
+        "https://avalanche-c-chain-rpc.publicnode.com",
+        "https://1rpc.io/avax/c",
+        "https://api.avax.network/ext/bc/C/rpc"
+      ]
+    },
+    "linea": {
+      "chainId": 59144,
+      "drpc": "linea",
+      "rpc": [
+        "https://linea-rpc.publicnode.com",
+        "https://1rpc.io/linea",
+        "https://rpc.linea.build"
+      ]
+    },
+    "scroll": {
+      "chainId": 534352,
+      "drpc": "scroll",
+      "rpc": [
+        "https://scroll-rpc.publicnode.com",
+        "https://1rpc.io/scroll",
+        "https://rpc.scroll.io"
+      ]
+    },
+    "gnosis": {
+      "chainId": 100,
+      "drpc": "gnosis",
+      "rpc": [
+        "https://gnosis-rpc.publicnode.com",
+        "https://1rpc.io/gnosis",
+        "https://rpc.gnosischain.com"
+      ]
+    }
+  }
+}

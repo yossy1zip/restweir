@@ -1,0 +1,21 @@
+[package]
+name = "restweir"
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+description = "Local HTTP relay for public exchange REST APIs and read-only EVM JSON-RPC with centralized weight budgeting, priority lanes, per-venue ban shutoff, coalescing, and caching"
+repository = "https://github.com/yossy1zip/restweir"
+readme = "README.md"
+keywords = ["binance", "rate-limit", "proxy", "relay", "http"]
+categories = ["network-programming", "web-programming::http-server"]
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
+axum = { version = "0.8" }
+serde_json = "1"
+clap = { version = "4", features = ["derive"] }
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+bytes = "1"
+
+[dev-dependencies]
+tokio = { version = "1", features = ["full"] }
