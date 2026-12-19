@@ -1,6 +1,6 @@
 # restweir
 
-A local HTTP weir for public exchange REST APIs and read-only EVM JSON-RPC.
+A rate-limit-aware local proxy for public crypto exchange REST APIs (Binance, bitbank, bitFlyer, Coincheck, Lighter) and read-only EVM JSON-RPC.
 
 [![License: MIT OR Apache-2.0](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue.svg)](#license)
 [![CI](https://github.com/yossy1zip/restweir/actions/workflows/ci.yml/badge.svg)](https://github.com/yossy1zip/restweir/actions/workflows/ci.yml)
